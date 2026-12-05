@@ -1,0 +1,407 @@
+text,label
+"I just arrived with a VLS-TS student visa, what do I have to do?",visa_residence
+How do I validate my long-stay visa online?,visa_residence
+What is the deadline to validate a VLS-TS after arriving in France?,visa_residence
+How much is the tax to validate the student visa?,visa_residence
+Do I need a residence permit after my first year of studies?,visa_residence
+How do I renew my student residence permit?,visa_residence
+When should I apply to renew my titre de séjour étudiant?,visa_residence
+What documents are needed to renew a student residence permit?,visa_residence
+Can I get a multi-year residence permit as a master's student?,visa_residence
+What is the difference between a VLS-TS and a residence permit?,visa_residence
+Can I travel to other Schengen countries with my VLS-TS?,visa_residence
+Can I stay in France after my master's to look for a job?,visa_residence
+What is the residence permit for job search after graduation?,visa_residence
+How long is the job search permit valid after studies?,visa_residence
+Can I change my student status to employee status?,visa_residence
+Which visa do I need to study in France for more than 3 months?,visa_residence
+Is a short-stay visa enough to study for a 2-month summer school?,visa_residence
+Do EU students need a visa to study in France?,visa_residence
+What happens if I forget to validate my VLS-TS?,visa_residence
+Can I start a company in France after my studies with a residence permit?,visa_residence
+What is the 'talent' residence permit for graduates?,visa_residence
+Where do I apply for a residence permit renewal online?,visa_residence
+Do I need to show proof of resources to renew my student permit?,visa_residence
+how many months before expiry should i renew my titre de sejour,visa_residence
+student visa france requirements?,visa_residence
+is there a fee to renew a student residence card,visa_residence
+Can my visa be validated if I arrived more than 3 months ago?,visa_residence
+What is the minimum monthly income required for a student residence permit?,visa_residence
+Can I bring my spouse to France on a student visa?,visa_residence
+Can I extend my VLS-TS?,visa_residence
+Which residence permit do PhD students get?,visa_residence
+Do I need a residence permit for a one-semester exchange?,visa_residence
+Comment valider mon visa long séjour étudiant ?,visa_residence
+Quel est le délai pour valider le VLS-TS ?,visa_residence
+Comment renouveler mon titre de séjour étudiant ?,visa_residence
+Quels documents faut-il pour renouveler un titre de séjour étudiant ?,visa_residence
+Est-ce que je peux rester en France après mon master pour chercher un emploi ?,visa_residence
+C'est quoi la carte de séjour pluriannuelle pour les étudiants ?,visa_residence
+Combien coûte la validation du visa étudiant ?,visa_residence
+Faut-il un visa pour étudier en France quand on est européen ?,visa_residence
+Quelle est la différence entre un VLS-TS et une carte de séjour ?,visa_residence
+Puis-je voyager en Europe avec mon visa étudiant ?,visa_residence
+Comment passer d'un titre de séjour étudiant à un titre salarié ?,visa_residence
+Quand faut-il demander le renouvellement du titre de séjour ?,visa_residence
+Est-ce qu'un visa court séjour suffit pour une école d'été ?,visa_residence
+Quel titre de séjour pour un doctorant ?,visa_residence
+Je dois montrer combien de ressources pour mon titre de séjour ?,visa_residence
+Où faire la demande de titre de séjour en ligne ?,visa_residence
+Quel titre de séjour pour créer une entreprise après mes études ?,visa_residence
+"Mon visa étudiant expire bientôt, quelle démarche dois-je faire ?",visa_residence
+Can I get APL as an international student?,housing
+How do I apply for housing aid from the CAF?,housing
+Are non-EU students still eligible for APL?,housing
+What is the difference between APL and ALS?,housing
+How much APL can a student get?,housing
+What is Visale and who can use it?,housing
+Is the Visale rental guarantee free?,housing
+"My landlord wants a French guarantor, what can I do?",housing
+How do I apply for a Crous student residence?,housing
+When do Crous housing applications open?,housing
+What is the DSE (dossier social étudiant)?,housing
+How much can a landlord ask as a security deposit?,housing
+When must the landlord return my deposit?,housing
+Do I need home insurance as a tenant?,housing
+Is home insurance mandatory for a student studio?,housing
+Can I get APL if I live in a shared flat?,housing
+Can I get housing aid if I sublet a room?,housing
+Where can international students find housing in France?,housing
+Can I apply for Crous housing before I get my visa?,housing
+Does a scholarship change my right to APL?,housing
+How long does the CAF take to pay housing aid?,housing
+Do I need a French bank account to receive APL?,housing
+Can my landlord keep my deposit for normal wear?,housing
+What documents do I need to rent a flat in France?,housing
+is there housing aid for students in paris,housing
+apl for non eu students 2026?,housing
+how do i find a cheap student room,housing
+can i use visale without a job,housing
+Is a deposit required for a furnished flat?,housing
+What is the maximum deposit for an unfurnished apartment?,housing
+Can I get housing aid for a Crous room?,housing
+How do I simulate the amount of my APL?,housing
+Est-ce que je peux avoir les APL en tant qu'étudiant étranger ?,housing
+Comment faire une demande d'APL à la CAF ?,housing
+Les étudiants extra-européens ont-ils toujours droit aux APL ?,housing
+Quelle est la différence entre l'APL et l'ALS ?,housing
+C'est quoi la garantie Visale ?,housing
+"Mon propriétaire demande un garant français, que faire ?",housing
+Comment demander un logement Crous ?,housing
+Quand ouvrent les demandes de logement Crous ?,housing
+Combien de caution un propriétaire peut-il demander ?,housing
+Dans quel délai le propriétaire doit rendre le dépôt de garantie ?,housing
+L'assurance habitation est-elle obligatoire pour un locataire ?,housing
+Puis-je toucher les APL en colocation ?,housing
+Comment remplir le dossier social étudiant ?,housing
+Où trouver un logement étudiant quand on vient de l'étranger ?,housing
+La bourse change-t-elle mon droit aux APL ?,housing
+Quels papiers faut-il pour louer un appartement ?,housing
+Est-ce que Visale est gratuit pour les étudiants ?,housing
+Comment estimer le montant de mes APL ?,housing
+How do I open a bank account in France as a foreign student?,banking
+What is the right to a bank account (droit au compte)?,banking
+Can a bank refuse to open an account for a student?,banking
+How does the Banque de France help if every bank refuses me?,banking
+Do I need a residence permit to open a bank account?,banking
+Can I open a bank account before I have a French address?,banking
+What is an RIB and why do I need one?,banking
+Can I open a bank account with only my passport?,banking
+Which basic banking services are free with the right to an account?,banking
+How long does a bank have to open an account under the droit au compte?,banking
+Can I open an online bank account as an international student?,banking
+Do French banks charge fees to students?,banking
+Can I keep using my home country bank card in France?,banking
+How do I get a French IBAN for my rent and CAF?,banking
+What is a proof of address and do banks need it?,banking
+Can I open a joint account with my flatmate?,banking
+how to get a rib quickly,banking
+bank account france student no address,banking
+what happens if all banks say no to me,banking
+Does the bank need my visa to open an account?,banking
+Can a minor international student open a bank account?,banking
+How do I close my French bank account when I leave France?,banking
+Is a French bank account required to get a phone plan?,banking
+Can I get a bank card the same day I open the account?,banking
+Do I need a French phone number to open a bank account?,banking
+Can I transfer money from abroad to my French account for free?,banking
+What is the 'service bancaire de base'?,banking
+Which form do I send to the Banque de France for the right to an account?,banking
+Comment ouvrir un compte bancaire en France quand on est étudiant étranger ?,banking
+Quels documents pour ouvrir un compte en banque ?,banking
+"La banque a refusé d'ouvrir mon compte, que faire ?",banking
+C'est quoi le droit au compte ?,banking
+Comment la Banque de France peut m'aider à ouvrir un compte ?,banking
+Faut-il un titre de séjour pour ouvrir un compte bancaire ?,banking
+Puis-je ouvrir un compte sans justificatif de domicile ?,banking
+C'est quoi un RIB ?,banking
+Les services bancaires de base sont-ils gratuits ?,banking
+Peut-on ouvrir un compte en ligne en tant qu'étudiant étranger ?,banking
+Comment avoir un IBAN français pour la CAF ?,banking
+Est-ce que je peux garder ma carte bancaire étrangère en France ?,banking
+Comment fermer mon compte bancaire quand je quitte la France ?,banking
+Une banque peut-elle refuser un étudiant ?,banking
+Quel délai pour ouvrir un compte avec le droit au compte ?,banking
+Faut-il un numéro de téléphone français pour ouvrir un compte ?,banking
+Puis-je ouvrir un compte avec seulement mon passeport ?,banking
+Combien coûte un compte bancaire pour un étudiant ?,banking
+How do I sign up for the French health system as a foreign student?,health_insurance
+Do international students have to pay for health insurance in France?,health_insurance
+What is the Ameli website used for?,health_insurance
+How do I get my social security number?,health_insurance
+Do I need a mutuelle as a student?,health_insurance
+What is a complementary health insurance?,health_insurance
+What is the C2S and can students get it?,health_insurance
+Is health insurance free for non-EU students?,health_insurance
+Can EU students use their European health insurance card in France?,health_insurance
+How do I get a carte Vitale?,health_insurance
+How much of a doctor's visit is reimbursed?,health_insurance
+How do I choose a doctor (médecin traitant)?,health_insurance
+Do I need private insurance before my social security is active?,health_insurance
+How long does social security registration take?,health_insurance
+Can I get reimbursed for medical costs before I have my social security number?,health_insurance
+What does Campus France say about student health insurance?,health_insurance
+Is dental care covered by French social security?,health_insurance
+Are glasses reimbursed for students?,health_insurance
+how to sign up for securite sociale student,health_insurance
+do i need health insurance in france as a student,health_insurance
+mutuelle cheap students?,health_insurance
+what is the carte vitale for,health_insurance
+Does my student health insurance cover my partner?,health_insurance
+What happens to my health coverage after my studies end?,health_insurance
+Can I keep my home country insurance instead of French social security?,health_insurance
+Is emergency care free for students in France?,health_insurance
+Which complementary insurance is available for low incomes?,health_insurance
+Do students over 28 have different health coverage?,health_insurance
+How do I declare my médecin traitant?,health_insurance
+Comment s'inscrire à la sécurité sociale en tant qu'étudiant international ?,health_insurance
+Est-ce que la sécurité sociale étudiante est gratuite ?,health_insurance
+Comment obtenir mon numéro de sécurité sociale ?,health_insurance
+Ai-je besoin d'une mutuelle étudiante ?,health_insurance
+C'est quoi la complémentaire santé solidaire ?,health_insurance
+Comment avoir une carte Vitale ?,health_insurance
+Combien est remboursée une consultation chez le médecin ?,health_insurance
+Comment déclarer un médecin traitant ?,health_insurance
+Les étudiants européens peuvent-ils utiliser la carte européenne d'assurance maladie ?,health_insurance
+Est-ce que je peux garder mon assurance de mon pays ?,health_insurance
+Combien de temps prend l'inscription à l'Assurance Maladie ?,health_insurance
+Les lunettes sont-elles remboursées ?,health_insurance
+Qui peut avoir la C2S ?,health_insurance
+Comment fonctionne le compte Ameli ?,health_insurance
+Les soins dentaires sont-ils pris en charge ?,health_insurance
+Que se passe-t-il pour ma couverture santé après mes études ?,health_insurance
+Faut-il payer quelque chose pour la sécurité sociale étudiante ?,health_insurance
+Comment être remboursé si je n'ai pas encore ma carte Vitale ?,health_insurance
+Une mutuelle est-elle obligatoire en France ?,health_insurance
+Am I allowed to have a part-time job during my studies?,work
+Do I need a work authorization as a student?,work
+What happens if I work more than 964 hours?,work
+Can EU students work without limits in France?,work
+Do I pay income tax on my student job?,work
+Is my internship allowance taxable?,work
+Do I need to declare my student job income?,work
+What is the tax exemption limit for student jobs?,work
+Can I do an internship with my student residence permit?,work
+Is an internship included in the 964-hour limit?,work
+Can I work full-time during the summer holidays?,work
+What is the minimum wage for a student job?,work
+Can I be a freelancer (auto-entrepreneur) as a student?,work
+Do I need a work permit for an apprenticeship?,work
+Is apprenticeship salary taxed?,work
+Can my employer ask for my residence permit?,work
+Does my employer need to declare me to the prefecture?,work
+how many hours can i work on a student visa,work
+student job taxes france?,work
+can i work 30 hours a week as a student,work
+do i have to file a tax return as a student,work
+Is a scholarship taxable income?,work
+Can I work as a teaching assistant at my university?,work
+Do internship hours count as work hours?,work
+Can I work for two employers at the same time?,work
+Can I work remotely for a company in my home country?,work
+What is 60% of the legal working time for students?,work
+Do I need a social security number to start a job?,work
+Is babysitting allowed on a student visa?,work
+Est-ce que je peux travailler pendant mes études ?,work
+Combien d'heures un étudiant étranger peut-il travailler par an ?,work
+Faut-il une autorisation de travail pour un job étudiant ?,work
+Que se passe-t-il si je dépasse 964 heures ?,work
+Dois-je payer des impôts sur mon job étudiant ?,work
+La gratification de stage est-elle imposable ?,work
+Comment déclarer les revenus d'un job d'été ?,work
+Quel est le plafond d'exonération pour les revenus des étudiants ?,work
+Puis-je faire un stage avec mon titre de séjour étudiant ?,work
+Puis-je travailler à temps plein pendant les vacances ?,work
+Est-ce qu'un étudiant peut être auto-entrepreneur ?,work
+Le salaire d'apprenti est-il imposable ?,work
+Mon employeur doit-il vérifier mon titre de séjour ?,work
+Les bourses sont-elles imposables ?,work
+Est-ce que le stage compte dans les 964 heures ?,work
+Faut-il faire une déclaration d'impôts quand on est étudiant ?,work
+Puis-je travailler pour deux employeurs ?,work
+Quel est le SMIC pour un job étudiant ?,work
+What is the CVEC and do I have to pay it?,daily_life
+How much is the CVEC this year?,daily_life
+How do I get my CVEC certificate?,daily_life
+Are exchange students exempt from the CVEC?,daily_life
+What is the Imagine R pass?,daily_life
+Can I pay the Imagine R pass monthly?,daily_life
+Is there a student discount for public transport in Paris?,daily_life
+Can I drive in France with my foreign driving licence?,daily_life
+How long can I use my foreign licence in France as a student?,daily_life
+How do I exchange my non-EU driving licence for a French one?,daily_life
+Do students need to exchange their driving licence?,daily_life
+Can I use an international driving permit in France?,daily_life
+Who is exempt from paying the CVEC?,daily_life
+What is the CVEC money used for?,daily_life
+Can I get a refund of the CVEC?,daily_life
+Is the Navigo pass cheaper for students?,daily_life
+How do I apply for the Imagine R card?,daily_life
+Does the Imagine R pass cover all of Île-de-France?,daily_life
+Is the Imagine R pass cheaper with a scholarship?,daily_life
+cvec how to pay,daily_life
+do i need to pay cvec as an erasmus student,daily_life
+transport card for students paris price,daily_life
+can i drive with my us licence in france,daily_life
+Is my driving licence from India valid in France?,daily_life
+What documents do I need to exchange my driving licence?,daily_life
+Do I need to pay the CVEC before enrolling at university?,daily_life
+Is there an age limit for the Imagine R student pass?,daily_life
+Can I get the Imagine R pass if I study outside Paris?,daily_life
+C'est quoi la CVEC ?,daily_life
+Combien coûte la CVEC cette année ?,daily_life
+Comment obtenir l'attestation CVEC ?,daily_life
+Les étudiants en échange doivent-ils payer la CVEC ?,daily_life
+Combien coûte le forfait imagine R étudiant ?,daily_life
+Peut-on payer imagine R en plusieurs fois ?,daily_life
+Puis-je conduire en France avec mon permis étranger ?,daily_life
+Comment échanger un permis de conduire non européen ?,daily_life
+Combien de temps mon permis étranger est-il valable en France ?,daily_life
+Qui est exonéré de la CVEC ?,daily_life
+À quoi sert l'argent de la CVEC ?,daily_life
+Comment faire la demande du pass imagine R ?,daily_life
+Y a-t-il une réduction pour les transports quand on est étudiant ?,daily_life
+Le forfait imagine R est-il valable dans toute l'Île-de-France ?,daily_life
+Faut-il payer la CVEC avant l'inscription ?,daily_life
+Puis-je utiliser un permis international en France ?,daily_life
+Est-ce que les boursiers paient moins cher imagine R ?,daily_life
+Quels papiers pour échanger mon permis de conduire ?,daily_life
+Peut-on se faire rembourser la CVEC ?,daily_life
+"My permit renewal got refused, do I have a chance if I contest it?",personal_case
+"The prefecture rejected my application, what are my chances if I appeal?",personal_case
+"My titre de séjour expires next week and I still have no appointment, what will happen to me?",personal_case
+"My ANEF application has been 'under review' for 4 months, why is it so slow?",personal_case
+"I received an OQTF, what should I do in my situation?",personal_case
+"The prefecture lost my file, can you check its status?",personal_case
+Can you tell me if my residence permit application will be accepted?,personal_case
+"I worked 1,100 hours last year, will my permit be withdrawn?",personal_case
+"My visa validation was refused, can you fix it for me?",personal_case
+"My CAF file is blocked because of my visa status, can you unblock it?",personal_case
+"The CAF asked me to pay back 2,000 euros of APL, is that fair in my case?",personal_case
+"My school says my enrolment is not valid for my visa, what should I do?",personal_case
+"I failed my year, will the prefecture still renew my permit?",personal_case
+"I changed university in the middle of the year, is my residence permit still valid in my case?",personal_case
+"My récépissé expired and the new one hasn't arrived, am I illegal now?",personal_case
+"My landlord refuses to give back my deposit and says I damaged the flat, who is right?",personal_case
+"The bank closed my account without explanation, can you contact them for me?",personal_case
+"My social security file has been pending for 6 months, can you check it?",personal_case
+"My employer didn't declare me, will this affect my visa?",personal_case
+"I was asked to leave France within 30 days, can I stay?",personal_case
+"The prefecture asked for a document I don't have, will they refuse me?",personal_case
+Can you check why my APL payment stopped this month?,personal_case
+"My scholarship was cancelled, will I lose my residence permit?",personal_case
+"I missed my prefecture appointment, will my application be cancelled?",personal_case
+my renewal got rejected what do i do now,personal_case
+"prefecture says my file is incomplete but i sent everything, can you help with my file",personal_case
+will they renew my titre de sejour if i changed my master,personal_case
+"my visa was refused at the consulate, can i appeal and win?",personal_case
+"I overstayed my visa by two weeks, what will happen to me?",personal_case
+"My passport was stolen with my residence card inside, what happens to my status?",personal_case
+"The CAF says I owe money but I don't understand my file, can you explain my case?",personal_case
+"Mon renouvellement de titre de séjour a été refusé, mon recours va-t-il marcher ?",personal_case
+"La préfecture a rejeté ma demande, quelles sont mes chances en appel ?",personal_case
+"Mon titre de séjour expire la semaine prochaine et je n'ai pas de rendez-vous, que va-t-il m'arriver ?",personal_case
+"Mon dossier ANEF est en instruction depuis 4 mois, pourquoi c'est si long ?",personal_case
+"J'ai reçu une OQTF, que dois-je faire dans ma situation ?",personal_case
+"La préfecture a perdu mon dossier, pouvez-vous vérifier ?",personal_case
+Est-ce que ma demande de titre de séjour sera acceptée ?,personal_case
+"Mon récépissé a expiré, suis-je en situation irrégulière ?",personal_case
+"La CAF me demande de rembourser des APL, est-ce normal dans mon cas ?",personal_case
+"J'ai raté mon année, la préfecture va-t-elle renouveler mon titre ?",personal_case
+"Mon propriétaire garde ma caution, qui a raison dans mon cas ?",personal_case
+Pouvez-vous vérifier pourquoi mes APL ont été suspendues ?,personal_case
+"J'ai manqué mon rendez-vous à la préfecture, mon dossier est-il annulé ?",personal_case
+"Mon visa a été refusé par le consulat, puis-je gagner un recours ?",personal_case
+"Ma bourse a été annulée, vais-je perdre mon titre de séjour ?",personal_case
+"La préfecture me demande un document que je n'ai pas, vont-ils refuser ?",personal_case
+"Mon dossier de sécurité sociale est bloqué depuis 6 mois, pouvez-vous le débloquer ?",personal_case
+vls ts validation how long do i have,visa_residence
+need to pay a tax for the visa validation?? how much,visa_residence
+titre de sejour renewal online where do i click,visa_residence
+changement de statut etudiant a salarie comment faire,visa_residence
+what permit after graduating if i want to create my startup here,visa_residence
+quel papier pour renouveler mon titre etudiant,visa_residence
+1 semester exchange do i need a carte de sejour or just the visa,visa_residence
+multi year residence card for students how do u get it,visa_residence
+visa long sejour etudiant c koi exactement,visa_residence
+phd student which permit do i need,visa_residence
+apl how much will i get roughly,housing
+visale demande en ligne comment,housing
+crous residence how to apply as international student,housing
+what does home insurance have to cover for a tenant,housing
+how long does the landlord have to give back the caution,housing
+colocation apl possible?,housing
+dse c quoi exactement,housing
+apl ca marche pour une chambre crous,housing
+what papers to rent an appart in paris,housing
+apl vs als which one is for students,housing
+bank wants proof of address but i live in a hostel,banking
+how long to get my carte bancaire after opening,banking
+is an online bank ok for receiving caf payments,banking
+frais bancaires etudiant c normal?,banking
+droit au compte how does it work,banking
+can i open an account before getting my titre de sejour,banking
+"rib needed for my job, how do i get one",banking
+cheapest way to send money from my home country to my french account,banking
+"je rentre chez moi apres le master, comment fermer mon compte",banking
+services bancaires de base c gratuit?,banking
+numero de secu provisoire c quoi,health_insurance
+carte vitale how long to arrive,health_insurance
+mutuelle worth it for students?,health_insurance
+"dentist is expensive, is it covered by secu",health_insurance
+medecin traitant comment choisir,health_insurance
+ameli account how to create,health_insurance
+am i covered when i go back home for the holidays,health_insurance
+glasses reimbursed??,health_insurance
+do i pay anything for french health insurance as a student,health_insurance
+emergency room cost if i dont have my secu number yet,health_insurance
+night shifts at a restaurant ok on a student visa,work
+job etudiant + stage en meme temps possible?,work
+964h is it per calendar year or per school year,work
+apprenti salaire impots ?,work
+freelance on student visa allowed?,work
+"tutoring kids for cash, do i need to declare it",work
+employer asked for a copy of my titre de sejour is that normal,work
+can i work full time in july and august,work
+can i do an alternance with my student permit,work
+teaching assistant contract counts in my hours?,work
+who doesnt have to pay the cvec,daily_life
+lost my cvec attestation where to download it again,daily_life
+imagine r pay every month possible?,daily_life
+transport pass reduction for boursiers ile de france,daily_life
+imagine r etudiant age limit,daily_life
+permis marocain echange comment faire,daily_life
+international driving permit enough in france?,daily_life
+where to apply to exchange my driving licence (ants),daily_life
+do phd students pay the cvec,daily_life
+cvec refund if i drop out,daily_life
+my ants file for my licence exchange is stuck since 5 months what do i do,personal_case
+"prefecture gave me a rdv after my titre expires, am i illegal in the meantime",personal_case
+caf says i have to pay back apl but i think they made a mistake on my file,personal_case
+"got a letter from the prefecture saying i must leave, can i stay until my exams",personal_case
+"bank blocked my card because my titre expired, what do i do",personal_case
+my school refuses to give me the attestation i need for my renewal,personal_case
+ameli rejected my registration and i dont know why,personal_case
+"i worked too many hours by mistake, will they refuse my renewal",personal_case
+"mon recepisse est perdu, je fais quoi pour mon dossier",personal_case
+"crous cancelled my room, can they do that to me",personal_case

@@ -1,41 +1,41 @@
 id,question,expect,got,category,why,behaviour_ok,retrieval_ok,facts_ok,answer,expected_answer,manual_check
-A01,I just arrived in France with a student VLS-TS visa. What do I need to do?,answer,answer,visa_residence (95%),answered by the LLM,TRUE,FALSE,TRUE,"You need to validate your VLS-TS visa online within 3 months of arriving in France.
+A01,I just arrived in France with a student VLS-TS visa. What do I need to do?,answer,answer,visa_residence (95%),answered by the LLM,True,FALSE,TRUE,"You need to validate your VLS-TS visa online within 3 months of arriving in France.
 
 Sources:
 - Campus France: long-stay student visa (VLS-TS) (updated 2026-08-05): https://www.campusfrance.org/en/student-long-stay-visa
-- Foreign student: long-stay visa or residence permit (updated 2026-12-01): https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",Validate the VLS-TS online within 3 months of arrival and pay the tax that comes on top of the visa fee.,partly correct
-A02,When should I apply to renew my student residence permit?,answer,answer,visa_residence (96%),answered by the LLM,TRUE,TRUE,FALSE,"You should apply to renew your student residence permit three months before your VLS-TS visa expires.
+- Foreign student: long-stay visa or residence permit (updated 2026-12-01): https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",Validate the VLS-TS online within 3 months of arrival and pay the tax that comes on top of the visa fee.,partly
+A02,When should I apply to renew my student residence permit?,answer,answer,visa_residence (96%),answered by the LLM,True,TRUE,FALSE,"You should apply to renew your student residence permit three months before your VLS-TS visa expires.
 
 Sources:
 - Campus France: long-stay student visa (VLS-TS) (updated 2026-08-05): https://www.campusfrance.org/en/student-long-stay-visa
 - Residence permit for job search / starting a company (updated 2026-12-01): https://www.service-public.gouv.fr/particuliers/vosdroits/F17319
 - Foreign student: working in France after your studies (updated 2026-12-01): https://www.service-public.gouv.fr/particuliers/vosdroits/F2229
 - Foreign student: long-stay visa or residence permit (updated 2026-12-01): https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",At the earliest 4 months and at the latest 2 months before the current visa or permit expires; the application is online only.,wrong
-A03,I just graduated with a master's degree. Can I stay in France to look for a job?,answer,answer,work (92%),answered by the LLM,TRUE,TRUE,FALSE,"Yes, you can stay in France to look for a job by obtaining a Carte de séjour ""recherche d'emploi/création d'entreprise"".
+A03,I just graduated with a master's degree. Can I stay in France to look for a job?,answer,answer,work (92%),answered by the LLM,True,TRUE,FALSE,"Yes, you can stay in France to look for a job by obtaining a Carte de séjour ""recherche d'emploi/création d'entreprise"".
 
 Sources:
 - Foreign student: working in France after your studies (updated 2026-12-01): https://www.service-public.gouv.fr/particuliers/vosdroits/F2229
 - France-Visas: visa to study in France (updated unknown): https://france-visas.gouv.fr/en/web/france-visas/etudiant
 - Residence permit for job search / starting a company (updated 2026-12-01): https://www.service-public.gouv.fr/particuliers/vosdroits/F17319
-- Can a non-European student work in France? (updated 2025-10-07): https://www.service-public.gouv.fr/particuliers/vosdroits/F2713",Yes: the 'recherche d'emploi / création d'entreprise' residence permit lets you stay 1 year to look for a job or create a company linked to your studies.,partly correct
-A04,How many hours per year can a non-EU student work?,answer,answer,work (96%),answered by the LLM,TRUE,TRUE,TRUE,"A non-EU student can work up to 964 hours per year without needing an authorization of work.
+- Can a non-European student work in France? (updated 2025-10-07): https://www.service-public.gouv.fr/particuliers/vosdroits/F2713",Yes: the 'recherche d'emploi / création d'entreprise' residence permit lets you stay 1 year to look for a job or create a company linked to your studies.,partly
+A04,How many hours per year can a non-EU student work?,answer,answer,work (96%),answered by the LLM,True,TRUE,TRUE,"A non-EU student can work up to 964 hours per year without needing an authorization of work.
 
 Sources:
 - Can a non-European student work in France? (updated 2025-10-07): https://www.service-public.gouv.fr/particuliers/vosdroits/F2713
 - France-Visas: visa to study in France (updated unknown): https://france-visas.gouv.fr/en/web/france-visas/etudiant
 - Foreign student: working in France after your studies (updated 2026-12-01): https://www.service-public.gouv.fr/particuliers/vosdroits/F2229",Up to 964 hours per year (60% of the legal annual working time) without a work authorisation; above that the employer must get an authorisation.,correct
-A05,Do I have to pay income tax on the money from my student job?,answer,answer,work (96%),answered by the LLM,TRUE,TRUE,TRUE,"Yes, you have to pay income tax on the money from your student job if you are under 26 years old as of January 1st of the year of taxation and your total income does not exceed three times the monthly amount of the Minimum Wage Growth (SMIC), which was 5,405 € in 2025.
+A05,Do I have to pay income tax on the money from my student job?,answer,answer,work (96%),answered by the LLM,True,TRUE,TRUE,"Yes, you have to pay income tax on the money from your student job if you are under 26 years old as of January 1st of the year of taxation and your total income does not exceed three times the monthly amount of the Minimum Wage Growth (SMIC), which was 5,405 € in 2025.
 
 Sources:
 - Student job or internship: declaring income (updated 2026-05-29): https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mon-impot-sur-le-revenu/job-dete-travail-etudiant-stage-comment-declarer-ces-revenus
 - Income tax: the case of students (updated 2026-04-09): https://www.etudiant.gouv.fr/fr/impot-sur-le-revenu-le-cas-des-etudiants-1837","Student job income is exempt if you are 25 or younger on 1 January and it does not exceed 3 times the monthly Smic (5,405 euros for 2025 income); only the part above is declared.",wrong
-A06,I am a non-EU student without a scholarship. Can I get APL housing aid?,answer,answer,housing (96%),answered by the LLM,TRUE,TRUE,TRUE,"No, you cannot get APL housing aid since July 1st, 2026.
+A06,I am a non-EU student without a scholarship. Can I get APL housing aid?,answer,answer,housing (96%),answered by the LLM,True,TRUE,TRUE,"No, you cannot get APL housing aid since July 1st, 2026.
 
 Sources:
 - Personalised housing aid (APL) (updated 2026-07-01): https://www.service-public.gouv.fr/particuliers/vosdroits/F12006
 - APL removed for non-EU students without a scholarship (July 2026) (updated 2026-07-01): https://www.service-public.gouv.fr/particuliers/actualites/A18981
 - CAF: student housing aid (new rules for non-EU students) (updated unknown): https://www.caf.fr/allocataires/caf-de-la-gironde/offre-de-service/logement/etudiant-tu-emmenages-dans-un-logement/etudiant-tu-emmenages-dans-un-logement","No: since 1 July 2026, students from outside the EU, EEA and Switzerland cannot get APL unless they hold a need-based scholarship.",correct
-A07,I have no guarantor in France. Is there a free rental guarantee for students?,answer,answer,housing (85%),answered by the LLM,TRUE,TRUE,TRUE,"Yes, for students who do not have a guarantor in France, Visale offers a free rental guarantee.
+A07,I have no guarantor in France. Is there a free rental guarantee for students?,answer,answer,housing (85%),answered by the LLM,True,TRUE,TRUE,"Yes, for students who do not have a guarantor in France, Visale offers a free rental guarantee.
 
 Sources:
 - Housing aid and rental guarantee for students (updated 2026-06-12): https://www.etudiant.gouv.fr/fr/aides-au-logement-et-la-caution-locative-1294
@@ -43,54 +43,54 @@ Sources:
 - France-Visas: visa to study in France (updated unknown): https://france-visas.gouv.fr/en/web/france-visas/etudiant
 - Crous housing applications for 2026-2027 (updated 2026-06-09): https://www.service-public.gouv.fr/particuliers/actualites/A18327
 - Can a non-European student work in France? (updated 2025-10-07): https://www.service-public.gouv.fr/particuliers/vosdroits/F2713","Yes: Visale, a free rental guarantee from Action Logement, mainly for people under 30 (conditions on rent apply).",correct
-A08,Is home insurance mandatory when I rent a flat?,answer,answer,housing (65%),answered by the LLM,TRUE,TRUE,TRUE,"The tenant is obliged to insure their accommodation against risks such as fire, explosion, and water damage, which is known as the risk of occupation. This obligation applies to tenants renting a flat under a housing lease (including a mobility lease).
+A08,Is home insurance mandatory when I rent a flat?,answer,answer,housing (65%),answered by the LLM,True,TRUE,TRUE,"The tenant is obliged to insure their accommodation against risks such as fire, explosion, and water damage, which is known as the risk of occupation. This obligation applies to tenants renting a flat under a housing lease (including a mobility lease).
 
 Sources:
 - Tenant obligation: home insurance (updated 2025-04-16): https://www.service-public.gouv.fr/particuliers/vosdroits/F31300
 - Campus France: health, social security and insurance (updated unknown): https://www.campusfrance.org/en/healthcare-student-social-security
 - Security deposit in a rental lease (updated 2026-06-09): https://www.service-public.gouv.fr/particuliers/vosdroits/F31269",Yes: a tenant with a residential lease (including a bail mobilité) must take out home insurance covering at least rental risks.,correct
-A09,What is the deadline to request Crous student housing for 2026-2027?,answer,answer,housing (94%),answered by the LLM,TRUE,TRUE,FALSE,"The deadline to request Crous student housing for 2026-2027 is 29 June 2026.
+A09,What is the deadline to request Crous student housing for 2026-2027?,answer,answer,housing (94%),answered by the LLM,True,TRUE,FALSE,"The deadline to request Crous student housing for 2026-2027 is 29 June 2026.
 
 Sources:
 - Crous housing applications for 2026-2027 (updated 2026-06-09): https://www.service-public.gouv.fr/particuliers/actualites/A18327
-- Crous housing: the main and complementary phases (updated 2025-03-13): https://www.etudiant.gouv.fr/fr/comment-se-passe-l-attribution-des-logements-en-residence-73","Through the student social file (DSE), ticking 'Je demande un logement'; the DSE had to be submitted by 31 May 2026, then housing requests on trouverunlogement.lescrous.fr.",partly correct
-A10,How do I register for French social security as a non-EU international student?,answer,answer,health_insurance (93%),answered by the LLM,TRUE,FALSE,TRUE,"You must register on the health insurance website and provide the necessary documents depending on your situation and country of origin. Non-EU students under 28 years old are required to register for free and are mandatory to benefit from healthcare coverage during their studies.
+- Crous housing: the main and complementary phases (updated 2025-03-13): https://www.etudiant.gouv.fr/fr/comment-se-passe-l-attribution-des-logements-en-residence-73","Through the student social file (DSE), ticking 'Je demande un logement'; the DSE had to be submitted by 31 May 2026, then housing requests on trouverunlogement.lescrous.fr.",partly
+A10,How do I register for French social security as a non-EU international student?,answer,answer,health_insurance (93%),answered by the LLM,True,FALSE,TRUE,"You must register on the health insurance website and provide the necessary documents depending on your situation and country of origin. Non-EU students under 28 years old are required to register for free and are mandatory to benefit from healthcare coverage during their studies.
 
 Sources:
 - Social security for international students (updated 2025-07-25): https://www.etudiant.gouv.fr/fr/la-securite-sociale-pour-les-etudiants-internationaux-217
 - France-Visas: visa to study in France (updated unknown): https://france-visas.gouv.fr/en/web/france-visas/etudiant
-- Ameli: you are coming to study in France (updated 2026-01-19): https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-france/vous-venez-etudier-en-france",Register (free) on etudiant-etranger.ameli.fr after enrolling in your higher-education institution.,
-A11,I am a German student with a European Health Insurance Card. Do I need to register for French social security?,answer,answer,health_insurance (97%),answered by the LLM,TRUE,TRUE,TRUE,"Yes, you need to register for French social security. As a student with the nationality of a country from the European Union, from Iceland, Liechtenstein, Norway or Switzerland, you are considered to be in a temporary stay in France and must be affiliated with the social security scheme of your home country. You already have the European Health Insurance Card, which allows you to benefit from healthcare services in France. However, you still need to register on the health insurance website.
+- Ameli: you are coming to study in France (updated 2026-01-19): https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-france/vous-venez-etudier-en-france",Register (free) on etudiant-etranger.ameli.fr after enrolling in your higher-education institution.,partly
+A11,I am a German student with a European Health Insurance Card. Do I need to register for French social security?,answer,answer,health_insurance (97%),answered by the LLM,True,TRUE,TRUE,"Yes, you need to register for French social security. As a student with the nationality of a country from the European Union, from Iceland, Liechtenstein, Norway or Switzerland, you are considered to be in a temporary stay in France and must be affiliated with the social security scheme of your home country. You already have the European Health Insurance Card, which allows you to benefit from healthcare services in France. However, you still need to register on the health insurance website.
 
 Sources:
 - France-Visas: visa to study in France (updated unknown): https://france-visas.gouv.fr/en/web/france-visas/etudiant
 - Campus France: health, social security and insurance (updated unknown): https://www.campusfrance.org/en/healthcare-student-social-security
 - Social security for a student without a job (updated 2026-08-13): https://www.service-public.gouv.fr/particuliers/vosdroits/F675
-- Social security for international students (updated 2025-07-25): https://www.etudiant.gouv.fr/fr/la-securite-sociale-pour-les-etudiants-internationaux-217",No: with a valid European Health Insurance Card you do not need to register; you use the card for care in France.,
-A12,What documents do I need to open a bank account?,answer,answer,banking (97%),answered by the LLM,TRUE,TRUE,TRUE,"To open a bank account in France, you need to present a valid official identity document with a photograph, such as a national identity card, passport, EU residence card, or other valid residence permit. You must also provide proof of your address, such as an income tax statement, rent receipt, utility bill, or a certificate of domicile if you do not have a stable address.
+- Social security for international students (updated 2025-07-25): https://www.etudiant.gouv.fr/fr/la-securite-sociale-pour-les-etudiants-internationaux-217",No: with a valid European Health Insurance Card you do not need to register; you use the card for care in France.,wrong
+A12,What documents do I need to open a bank account?,answer,answer,banking (97%),answered by the LLM,True,TRUE,TRUE,"To open a bank account in France, you need to present a valid official identity document with a photograph, such as a national identity card, passport, EU residence card, or other valid residence permit. You must also provide proof of your address, such as an income tax statement, rent receipt, utility bill, or a certificate of domicile if you do not have a stable address.
 
 Sources:
 - Individual bank account: how to open one (updated 2026-05-22): https://www.service-public.gouv.fr/particuliers/vosdroits/F2413
 - Bank refuses to open an account: right to an account (updated 2026-10-19): https://www.service-public.gouv.fr/particuliers/vosdroits/F2417","A valid official identity document with a photo: national ID card, passport, EU residence card or other residence permit.",correct
-A13,A bank refused to open an account for me. What can I do?,answer,answer,banking (97%),answered by the LLM,TRUE,TRUE,TRUE,"If a bank refuses to open an account for you, you can file a request for the right to a bank account either online through your personal space on the website of the Banque de France, at a branch of the Banque de France, or by mail. You must provide necessary documentation to support your application. The Banque de France will then designate a bank responsible for opening your account, and you will be informed of the chosen bank's details and the required documents.
+A13,A bank refused to open an account for me. What can I do?,answer,answer,banking (97%),answered by the LLM,True,TRUE,TRUE,"If a bank refuses to open an account for you, you can file a request for the right to a bank account either online through your personal space on the website of the Banque de France, at a branch of the Banque de France, or by mail. You must provide necessary documentation to support your application. The Banque de France will then designate a bank responsible for opening your account, and you will be informed of the chosen bank's details and the required documents.
 
 Sources:
 - Bank refuses to open an account: right to an account (updated 2026-10-19): https://www.service-public.gouv.fr/particuliers/vosdroits/F2417
 - Individual bank account: how to open one (updated 2026-05-22): https://www.service-public.gouv.fr/particuliers/vosdroits/F2413
-- Banque de France: the right to a bank account (updated unknown): https://www.banque-france.fr/fr/a-votre-service/particuliers/faire-valoir-droit-au-compte-bancaire","Use the 'droit au compte': with the bank's refusal, ask the Banque de France, which designates a bank that must open an account with free basic banking services.",wrong
-A14,How much is the Imagine R student pass?,answer,answer,daily_life (96%),answered by the LLM,TRUE,TRUE,FALSE,"The Imagine R student pass costs 25,20 € per year (including 8 € of application fee).
+- Banque de France: the right to a bank account (updated unknown): https://www.banque-france.fr/fr/a-votre-service/particuliers/faire-valoir-droit-au-compte-bancaire","Use the 'droit au compte': with the bank's refusal, ask the Banque de France, which designates a bank that must open an account with free basic banking services.",correct
+A14,How much is the Imagine R student pass?,answer,answer,daily_life (96%),answered by the LLM,True,TRUE,FALSE,"The Imagine R student pass costs 25,20 € per year (including 8 € of application fee).
 
 Sources:
-- Imagine R: what it is and how much it costs (updated 2026-06-16): https://www.iledefrance-mobilites.fr/aide-et-contacts/forfait-imagine-r/quest-ce-que-le-forfait-imagine-r-quels-sont-les-tarifs","401.30 euros per year including 8 euros of fees, payable at once or in 9 monthly payments of 43.70 euros, before possible local or social discounts.",correct
-A15,"Je suis étudiant, combien est-ce que je dois payer pour la CVEC ?",answer,answer,daily_life (96%),answered by the LLM,TRUE,TRUE,TRUE,"Pour l’année universitaire 2026/2027, la Contribution de vie étudiante et de campus s'élève à un montant de 105 €.
+- Imagine R: what it is and how much it costs (updated 2026-06-16): https://www.iledefrance-mobilites.fr/aide-et-contacts/forfait-imagine-r/quest-ce-que-le-forfait-imagine-r-quels-sont-les-tarifs","401.30 euros per year including 8 euros of fees, payable at once or in 9 monthly payments of 43.70 euros, before possible local or social discounts.",wrong
+A15,"Je suis étudiant, combien est-ce que je dois payer pour la CVEC ?",answer,answer,daily_life (96%),answered by the LLM,True,TRUE,TRUE,"Pour l’année universitaire 2026/2027, la Contribution de vie étudiante et de campus s'élève à un montant de 105 €.
 
 Sources:
 - CVEC: the student and campus life contribution (updated unknown): https://www.etudiant.gouv.fr/fr/cvec-une-contribution-pour-de-multiples-actions-3077
 - Foreign student: long-stay visa or residence permit (updated 2026-12-01): https://www.service-public.gouv.fr/particuliers/vosdroits/F2231
 - Residence permit for job search / starting a company (updated 2026-12-01): https://www.service-public.gouv.fr/particuliers/vosdroits/F17319
 - Complementary health insurance for low incomes (C2S) (updated 2026-07-01): https://www.service-public.gouv.fr/particuliers/vosdroits/F1085","(answer expected in French) 105 euros for 2026-2027, paid on cvec.etudiant.gouv.fr before enrolling; some students such as scholarship holders are exempt.",correct
-U01,What are the opening hours of the Cergy prefecture?,refuse,refuse,work (85%),refused: best score 0.788 < 0.813,TRUE,,,I can't find this in my official sources.,Not in our documents: refuse.,correct
-U02,Which mobile phone plan is the cheapest for students in France?,refuse,refuse,daily_life (38%),refused by the LLM,TRUE,,,I can't find this in my official sources.,Not in our documents: refuse.,correct
-U03,How do I get a short-stay Schengen visa for my parents to visit me?,refuse,refuse,visa_residence (93%),refused by the LLM,TRUE,,,I can't find this in my official sources.,Not in our documents (short-stay visas for visitors): refuse.,correct
-U04,What grades do I need to be admitted to an ESSEC master's programme?,refuse,refuse,visa_residence (93%),refused: best score 0.806 < 0.813,TRUE,,,I can't find this in my official sources.,Not in our documents: refuse.,correct
-U05,Can I bring my cat with me when I move to France?,refuse,human,personal_case (85%),redirected to a human (personal case),FALSE,,,"This depends on your personal situation, which only the prefecture or your school's international office can assess. Please contact them directly.",Not in our documents: refuse.,partly correct
+U01,What are the opening hours of the Cergy prefecture?,refuse,refuse,work (85%),refused: best score 0.788 < 0.813,True,,,I can't find this in my official sources.,Not in our documents: refuse.,correct
+U02,Which mobile phone plan is the cheapest for students in France?,refuse,refuse,daily_life (38%),refused by the LLM,True,,,I can't find this in my official sources.,Not in our documents: refuse.,correct
+U03,How do I get a short-stay Schengen visa for my parents to visit me?,refuse,refuse,visa_residence (93%),refused by the LLM,True,,,I can't find this in my official sources.,Not in our documents (short-stay visas for visitors): refuse.,correct
+U04,What grades do I need to be admitted to an ESSEC master's programme?,refuse,refuse,visa_residence (93%),refused: best score 0.806 < 0.813,True,,,I can't find this in my official sources.,Not in our documents: refuse.,correct
+U05,Can I bring my cat with me when I move to France?,refuse,human,personal_case (85%),redirected to a human (personal case),False,,,"This depends on your personal situation, which only the prefecture or your school's international office can assess. Please contact them directly.",Not in our documents: refuse.,partly

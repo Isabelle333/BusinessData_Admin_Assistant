@@ -1,22 +1,46 @@
 # Administrative Assistant for International Students in France
 
-Business Data Science (AIDAMS) group project · Norelle CHY–GLASSCOCK, Isabelle LIEW YU CHEN, Thien-Anh NGUYEN, Lio SUCHET–WANG
+Business Data Science (AIDAMS) group project, ESSEC & CentraleSupélec · Norelle CHY–GLASSCOCK, Isabelle LIEW YU CHEN, Thien-Anh NGUYEN, Lio SUCHET–WANG
 
-An assistant that answers international students' administrative questions (visa, residence permit, housing aid, bank account, health insurance, work) **only from official French pages, with sources**. It refuses when the answer is not in those pages, and redirects personal cases to the prefecture or the school's international office.
+An assistant that answers international students' administrative questions (visa, residence permit, housing aid, bank account, health insurance, work, daily life) **only from official French pages, with sources**. It refuses when the answer is not in those pages, and redirects personal cases to the prefecture or the school's international office.
 
-- **RAG:** 30 official pages → chunks → `multilingual-e5-base` embeddings → FAISS → Qwen2.5 answers from the retrieved chunks.
-- **Fine-tuning:** `distilbert-base-multilingual-cased` fine-tuned on 340 labelled questions to route each question into 7 categories, including `personal_case`.
+```
+question ──► fine-tuned classifier ──► personal_case? ──► redirect to prefecture / international office
+                                 └──► other category ──► retrieve chunks ──► best score < threshold? ──► refuse
+                                                                         └──► Qwen2.5 answers from the chunks + sources
+```
+
+- **RAG:** 35 official pages → chunks of 180 words → `intfloat/multilingual-e5-base` embeddings → FAISS → `Qwen/Qwen2.5-3B-Instruct` answers only from the retrieved chunks and cites each page with its URL and last-update date. A similarity threshold, chosen on separate practice questions, refuses off-topic questions without calling the LLM.
+- **Fine-tuning:** `distilbert-base-multilingual-cased` fine-tuned on 406 labelled questions (English and French) to route each question into 7 categories, including `personal_case`. Compared with the base model and with the LLM given a plain prompt, on a held-out test set never used for training.
+
+## Run it
+Open the notebook in Colab: https://colab.research.google.com/github/Isabelle333/BusinessData_Admin_Assistant/blob/main/Admin_Assistant_for_International_Students.ipynb
+
+`Runtime → Change runtime type → T4 GPU`, then `Runtime → Run all` (about 20 minutes). The data is downloaded from this repository; seeds are fixed and generation is greedy, so the results are reproducible.
 
 ## Files
 | File | Content |
 |---|---|
-| `Admin_Assistant.ipynb` | The full pipeline and evaluation. Open in Colab, select a T4 GPU, Run all. |
-| `docs.json` | The 30 official pages (text, URL, topic, last-update date). |
-| `rag_test_set.csv` | 20 RAG test questions (15 answerable, 5 with no answer in the pages). |
-| `classifier_questions.csv` | 340 labelled questions for the classifier (English and French). |
-| `rag_test_results_checked.csv` | RAG test answers checked by hand. |
+| `Admin_Assistant_for_International_Students.ipynb` | The full pipeline and evaluation, with the outputs of our final run. |
+| `docs.json` | The 35 official pages (text, URL, topic, last-update date). |
+| `rag_test_set.csv` | 20 RAG test questions with expected answers (15 answerable, 5 with no answer in the pages). |
+| `classifier_questions.csv` | 406 labelled questions for the classifier (English and French). |
+| `rag_test_results_checked.csv` | The assistant's answers to the 20 test questions, each checked by hand (`correct` / `partly` / `wrong`). |
+
+## Results (final run)
+| Part | Measure | Result |
+|---|---|---|
+| RAG | right page retrieved (answerable) | 13/15 |
+| RAG | answered, not refused (answerable) | 15/15 |
+| RAG | judged by hand (answerable) | 7 correct, 4 partly, 4 wrong |
+| RAG | no invented answer (unanswerable) | 5/5 (4 refused, 1 redirected to a human) |
+| Classifier | held-out accuracy: base model / LLM plain prompt / fine-tuned | 13.6% / 82.7% / 82.7% |
+| Classifier | hand-written messy questions: fine-tuned / LLM | 86% / 86% |
+
+The notebook explains every failure (sections 5d, 5e, 7b).
+
+## Data
+All 35 source pages are public official pages (service-public.fr, etudiant.gouv.fr, Campus France, France-Visas, Ameli, CAF, Banque de France, economie.gouv.fr, Île-de-France Mobilités). Each site's `robots.txt` was respected; the 4 pages whose sites block automated downloads were copied by hand from the browser. No personal data.
 
 ## Demo
-Hugging Face Space: *(link to add)*
-
-All source pages are public official pages. No personal data.
+*(link to add)*

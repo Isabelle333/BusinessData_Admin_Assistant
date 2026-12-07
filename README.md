@@ -43,4 +43,4 @@ The notebook explains every failure (sections 5d, 5e, 7b).
 All 35 source pages are public official pages (service-public.fr, etudiant.gouv.fr, Campus France, France-Visas, Ameli, CAF, Banque de France, economie.gouv.fr, Île-de-France Mobilités). Each site's `robots.txt` was respected; the 4 pages whose sites block automated downloads were copied by hand from the browser. No personal data.
 
 ## Demo
-*(link to add)*
+huggingface.co/spaces/Lio0704/admin-assistant-intl-students 

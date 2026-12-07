@@ -26,6 +26,8 @@ Open the notebook in Colab: https://colab.research.google.com/github/Isabelle333
 | `rag_test_set.csv` | 20 RAG test questions with expected answers (15 answerable, 5 with no answer in the pages). |
 | `classifier_questions.csv` | 406 labelled questions for the classifier (English and French). |
 | `rag_test_results_checked.csv` | The assistant's answers to the 20 test questions, each checked by hand (`correct` / `partly` / `wrong`). |
+| `app.py` | The Gradio app run by the Hugging Face Space (same pipeline as notebook section 6). |
+| `requirements.txt` | The Python packages the Space installs. |
 
 ## Results (final run)
 | Part | Measure | Result |
@@ -43,4 +45,6 @@ The notebook explains every failure (sections 5d, 5e, 7b).
 All 35 source pages are public official pages (service-public.fr, etudiant.gouv.fr, Campus France, France-Visas, Ameli, CAF, Banque de France, economie.gouv.fr, Île-de-France Mobilités). Each site's `robots.txt` was respected; the 4 pages whose sites block automated downloads were copied by hand from the browser. No personal data.
 
 ## Demo
-huggingface.co/spaces/Lio0704/admin-assistant-intl-students 
+Hugging Face Space (Gradio on ZeroGPU): https://huggingface.co/spaces/Lio0704/admin-assistant-intl-students
+
+The Space runs the same pipeline as the notebook (`app.py`, `requirements.txt` in this repository), with the classifier loaded from https://huggingface.co/Lio0704/admin-assistant-classifier.

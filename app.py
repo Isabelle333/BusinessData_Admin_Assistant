@@ -1,7 +1,7 @@
 """Administrative Assistant for International Students in France: Hugging Face Space (ZeroGPU).
 
 Same pipeline as the notebook (sections 2, 3, 5g, 6, 8):
-fine-tuned classifier -> personal_case? redirect | retrieve chunks -> below threshold? refuse | Qwen2.5 answers + sources.
+fine-tuned classifier -> personal_case? redirect | retrieve chunks -> below threshold? refuse | Qwen2.5 answers + the sources it relies on.
 The embedder and the classifier run on CPU; only the LLM uses the GPU, inside @spaces.GPU.
 """
 import spaces   # must be imported before torch on ZeroGPU, otherwise: "No CUDA GPUs are available"
@@ -147,6 +147,37 @@ def build_prompt(question, retrieved):
     return f"Context:\n{context}\n\nQuestion: {question}\n\nAnswer in {question_language(question)}."
 
 
+def says_refuse(answer):
+    """True if the model wrote the refusal sentence (with a straight or a curly apostrophe)."""
+    return REFUSE in answer.replace("\u2019", "'")
+
+
+def numbers_in(text):
+    """Numbers of 3 digits or more, written the same way whatever the separators (5 405 / 5,405 -> '5405', 25,20 -> '2520').
+    Years and shorter numbers (ages, days, '60 %') are left out: they are on too many pages to show where a fact comes from."""
+    found = set()
+    for m in re.finditer(r"(?<!\d)(?:\d{1,3}(?:[ \u00a0\u202f.,]\d{3})+|\d+)(?:[.,]\d{1,2})?(?!\d)", text):
+        raw, digits = m.group(0), re.sub(r"\D", "", m.group(0))
+        if len(digits) >= 3 and not re.fullmatch(r"(19|20)\d\d", raw):
+            found.add(digits)
+    return found
+
+
+def cited_pages(answer, retrieved):
+    """The pages the answer relies on, instead of every retrieved page (notebook section 6):
+    the page of the retrieved chunk closest in meaning to the answer (same e5 model as retrieval),
+    plus every retrieved page that contains a number the answer gives, so each number can be checked on its page."""
+    a = embedder.encode([f"query: {answer}"], normalize_embeddings=True)[0]
+    c = embedder.encode([f"passage: {ch['title']}. {ch['text']}" for _, ch in retrieved], normalize_embeddings=True)
+    closest = retrieved[int(np.argmax(np.asarray(c) @ np.asarray(a)))][1]
+    cited = {closest["url"]: closest}
+    numbers = numbers_in(answer)
+    for _, ch in retrieved:
+        if numbers & numbers_in(ch["text"]):
+            cited.setdefault(ch["url"], ch)
+    return list(cited.values())
+
+
 def assistant(question, k=6, per_doc=3):
     category, confidence = classify(question)
     retrieved = retrieve(question, k=k, per_doc=per_doc)
@@ -156,18 +187,14 @@ def assistant(question, k=6, per_doc=3):
         answer, why = REFUSE, f"refused: best score {retrieved[0][0]:.3f} < {THRESHOLD}"
     else:
         answer = ask_llm(SYSTEM_RAG, build_prompt(question, retrieved))
-        why = "answered by the LLM"
-        if REFUSE in answer and len(answer) > len(REFUSE) + 20:   # the model refused AND answered: keep the answer
-            answer = answer.replace(REFUSE, "").strip()
-            why = "answered by the LLM (refusal sentence removed)"
-        if REFUSE in answer:
-            why = "refused by the LLM"
+        if says_refuse(answer):
+            # The model says the answer is not in the context: anything else it wrote is not supported, so refuse.
+            why = "refused by the LLM" + ("" if len(answer) <= len(REFUSE) + 20 else " (it also wrote an answer, dropped)")
+            answer = REFUSE
         else:
-            used = {}
-            for s, c in retrieved:
-                if s >= THRESHOLD:
-                    used.setdefault(c["url"], c)
-            answer += "\n\nSources:\n" + "\n".join(f"- {c['title']} (updated {c['date']}): {u}" for u, c in used.items())
+            why = "answered by the LLM"
+            answer += "\n\nSources:\n" + "\n".join(f"- {c['title']} (updated {c['date']}): {c['url']}"
+                                                   for c in cited_pages(answer, retrieved))
     sources = "\n".join(f"{s:.3f}  [{c['doc_id']}] {c['date']}  {c['url']}" for s, c in retrieved)
     return answer, f"{category} ({confidence:.0%})", why, sources
 

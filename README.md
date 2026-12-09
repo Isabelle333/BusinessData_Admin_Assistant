@@ -52,4 +52,4 @@ All 35 source pages are public official pages (service-public.fr, etudiant.gouv.
 ## Demo
 Hugging Face Space (Gradio on ZeroGPU): https://huggingface.co/spaces/Lio0704/admin-assistant-intl-students
 
-The Space runs the same pipeline as the notebook (`app.py`, `requirements.txt` in this repository), with the classifier loaded from https://huggingface.co/Lio0704/admin-assistant-classifier. `app.py` copies the `THRESHOLD` chosen in notebook section 3. The notebook runs the LLM in float16 on a T4 and the Space in bfloat16, so a few Space answers can differ slightly from the evaluated ones.
+The Space runs the same pipeline as the notebook (`app.py`, `requirements.txt` in this repository), with the classifier loaded from https://huggingface.co/Lio0704/admin-assistant-classifier. 
